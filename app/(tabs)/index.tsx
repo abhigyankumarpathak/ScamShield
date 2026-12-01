@@ -4,6 +4,7 @@ import { StyleSheet, View } from 'react-native';
 import { AppText } from '@/components/AppText';
 import { BigButton } from '@/components/BigButton';
 import { ScreenContainer } from '@/components/ScreenContainer';
+import { TrustedPersonButton } from '@/components/TrustedPersonButton';
 import { useTheme } from '@/theme/useTheme';
 
 export default function HomeScreen() {
@@ -47,13 +48,7 @@ export default function HomeScreen() {
           onPress={() => router.navigate('/learn')}
           accessibilityHint="Short lessons about common scams"
         />
-        <BigButton
-          label="Call my trusted person"
-          icon="account-heart"
-          variant="secondary"
-          onPress={() => router.push('/settings')}
-          accessibilityHint="Call or text the person you trust"
-        />
+        <TrustedPersonButton mode="call" label="Call my trusted person" />
       </View>
     </ScreenContainer>
   );

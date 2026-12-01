@@ -3,6 +3,7 @@ import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { SettingsProvider, useSettings } from '@/context/SettingsContext';
+import { TrustedPersonProvider } from '@/context/TrustedPersonContext';
 import { useTheme } from '@/theme/useTheme';
 
 function AppStack() {
@@ -26,7 +27,9 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider>
       <SettingsProvider>
-        <AppStack />
+        <TrustedPersonProvider>
+          <AppStack />
+        </TrustedPersonProvider>
       </SettingsProvider>
     </SafeAreaProvider>
   );
