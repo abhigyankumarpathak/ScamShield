@@ -44,7 +44,8 @@
     "web": "expo start --web",
     "test": "jest",
     "test:watch": "jest --watch",
-    "lint": "expo lint && tsc --noEmit"
+    "lint": "expo lint && tsc --noEmit",
+    "build:web": "expo export -p web && node scripts/build-sw.js"
   },
   "private": true,
   "jest": {
