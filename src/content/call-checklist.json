@@ -1,0 +1,60 @@
+{
+  "intro": "Answer a few quick questions about the call. You can keep the person on the line or put them on hold.",
+  "questions": [
+    {
+      "id": "gift_cards",
+      "question": "Are they asking you to pay with gift cards?",
+      "why": "They asked for gift cards. Real companies and government offices never take gift cards as payment."
+    },
+    {
+      "id": "money_transfer",
+      "question": "Are they asking you to wire money, or send it with an app like Zelle, Venmo, or Cash App?",
+      "why": "They asked you to send money in a way that can't be undone. Once it's gone, it's very hard to get back."
+    },
+    {
+      "id": "crypto",
+      "question": "Are they asking for Bitcoin or crypto, or to use a Bitcoin machine?",
+      "why": "They asked for Bitcoin or crypto. Real banks and government offices never ask for this."
+    },
+    {
+      "id": "cash_courier",
+      "question": "Are they asking you to take out cash, or give money to someone who will come to your home?",
+      "why": "They want cash or a pickup at your home. Real agencies and banks never send someone to collect money."
+    },
+    {
+      "id": "secret",
+      "question": "Are they telling you to keep this a secret, even from family or the bank?",
+      "why": "They told you to keep it secret. Scammers don't want anyone to warn you."
+    },
+    {
+      "id": "rushing",
+      "question": "Are they rushing you, or saying something bad will happen if you don't act right now?",
+      "why": "They are rushing or threatening you. Real companies give you time to check."
+    },
+    {
+      "id": "codes",
+      "question": "Are they asking for a code sent to your phone, a password, a PIN, or your Social Security number?",
+      "why": "They asked for private codes or numbers. Nobody real needs these on a call they made to you."
+    },
+    {
+      "id": "computer",
+      "question": "Are they asking you to let them into your computer or phone, or to download an app?",
+      "why": "They want to get into your computer or phone. Real tech support does not call you out of the blue."
+    },
+    {
+      "id": "family",
+      "question": "Do they say they are a family member, or speaking for one, who is in trouble and needs money?",
+      "why": "A 'family emergency' that needs money fast is a common trick. Voices can even be faked with computers."
+    }
+  ],
+  "hangUp": {
+    "title": "HANG UP.",
+    "subtitle": "This is a scam pattern.",
+    "sayThis": "I'll call you back on the official number.",
+    "then": "Then hang up. Look up the real number yourself — on your card, your bill, or the company's real website."
+  },
+  "noFlags": {
+    "title": "No big warning signs so far.",
+    "body": "Scammers can still be tricky. If anything feels wrong, it's OK to hang up. You can always call back on the official number."
+  }
+}
