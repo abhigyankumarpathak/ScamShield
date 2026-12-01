@@ -320,6 +320,8 @@ export const rules: Rule[] = [
     patterns: [
       /\b(send|give|tell|read|share|forward|text|reply with|confirm|provide)\b(?:[^.!?\n]|\.(?=\S)){0,25}\b(the|that|your|this|6[- ]digit|six[- ]digit|verification|security|login|one[- ]time)\b(?:[^.!?\n]|\.(?=\S)){0,20}\b(code|pin|otp|passcode)\b/,
       /\bwhat('?s| is) the code\b/,
+      // "I sent my code to your number by mistake, can you send it back?"
+      /\bcode\b[\s\S]{0,80}\b(send|give|tell|read|forward|text) (it|that|the code|them)\b/,
       /\bcode (i|we|that was|you)\b(?:[^.!?\n]|\.(?=\S)){0,15}\b(just )?(sent|got|received|texted)\b/,
     ],
     guards: [DONT_SHARE, NEVER_ASK],
@@ -332,7 +334,7 @@ export const rules: Rule[] = [
     plainEnglish:
       'They ask for private information like passwords, PINs, bank details, or your Social Security number.',
     patterns: [
-      /\b(confirm|verify|update|provide|send|enter|give|re-?enter|validate|reply with)\b(?:[^.!?\n]|\.(?=\S)){0,30}\b(ssn|social security number|password|pin|bank account|account number|routing number|card number|card details|date of birth|medicare number|member id|mother'?s maiden|login|credentials|billing (info|information|details)|payment (info|information|details|method)|personal (info|information|details)|identity|your (account|information|details))\b/,
+      /\b(confirm|verify|update|provide|send|enter|give|re-?enter|validate|reply with|tell (me|us))\b(?:[^.!?\n]|\.(?=\S)){0,30}\b(ssn|social security number|password|pin|bank account|account number|routing number|card number|card details|date of birth|medicare number|member id|mother'?s maiden|login|credentials|billing (info|information|details)|payment (info|information|details|method)|personal (info|information|details)|identity|your (account|information|details))\b/,
       /\b(what is|what'?s) your\b(?:[^.!?\n]|\.(?=\S)){0,15}\b(ssn|social security|password|pin|account number)\b/,
     ],
     guards: [NEVER_ASK],
