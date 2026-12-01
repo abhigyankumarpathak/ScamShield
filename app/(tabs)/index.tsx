@@ -1,14 +1,27 @@
 import { router } from 'expo-router';
+import { useEffect } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/AppText';
 import { BigButton } from '@/components/BigButton';
 import { ScreenContainer } from '@/components/ScreenContainer';
 import { TrustedPersonButton } from '@/components/TrustedPersonButton';
+import { isOnboardingDone } from '@/storage/onboarding';
 import { useTheme } from '@/theme/useTheme';
 
 export default function HomeScreen() {
   const { spacing, colors } = useTheme();
+
+  // Show the welcome screens the very first time the app opens.
+  useEffect(() => {
+    let active = true;
+    isOnboardingDone().then((done) => {
+      if (active && !done) router.replace('/onboarding');
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   return (
     <ScreenContainer showNav={false}>
