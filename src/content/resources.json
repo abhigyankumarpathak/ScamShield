@@ -1,0 +1,58 @@
+{
+  "_about": "Official places to get help or report a scam. Every phone number and URL must be checked by a person before release; set verified to true only after checking against the source URL.",
+  "resources": [
+    {
+      "id": "ftc",
+      "name": "Report it to the FTC",
+      "description": "The Federal Trade Commission collects scam reports and shares them with law enforcement.",
+      "phone": null,
+      "url": "https://reportfraud.ftc.gov",
+      "source": "https://reportfraud.ftc.gov",
+      "verified": false
+    },
+    {
+      "id": "aarp",
+      "name": "AARP Fraud Watch Network Helpline",
+      "description": "Free help from trained volunteers. You don't have to be an AARP member.",
+      "phone": "877-908-3360",
+      "url": "https://www.aarp.org/money/scams-fraud/helpline/",
+      "source": "https://www.aarp.org/money/scams-fraud/helpline/",
+      "verified": false
+    },
+    {
+      "id": "elder-fraud-hotline",
+      "name": "National Elder Fraud Hotline",
+      "description": "From the U.S. Department of Justice, for people 60 and older.",
+      "phone": "833-372-8311",
+      "url": "https://ovc.ojp.gov/program/stop-elder-fraud/providing-help-restoring-hope",
+      "source": "https://ovc.ojp.gov/program/stop-elder-fraud/providing-help-restoring-hope",
+      "verified": false
+    },
+    {
+      "id": "ic3",
+      "name": "FBI Internet Crime Complaint Center",
+      "description": "Report scams that happened online, by email, or with crypto.",
+      "phone": null,
+      "url": "https://www.ic3.gov",
+      "source": "https://www.ic3.gov",
+      "verified": false
+    },
+    {
+      "id": "police",
+      "name": "Your local police",
+      "description": "Call your local police non-emergency number to make a report. Look it up on your city or county website. If you are in danger right now, call 911.",
+      "phone": null,
+      "url": null,
+      "source": null,
+      "verified": false
+    }
+  ],
+  "ifYouPaid": [
+    "Call your bank or card company right away. Use the number on the back of your card.",
+    "If you paid with gift cards, call the company that sold the card and ask them to freeze it. Keep the card and receipt.",
+    "Change any passwords you shared.",
+    "Tell your trusted person. You did nothing wrong — scammers are professionals.",
+    "Report it using one of the places below."
+  ],
+  "statistics": []
+}
