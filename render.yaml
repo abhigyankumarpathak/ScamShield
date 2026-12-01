@@ -1,0 +1,49 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+services:
+  # Web app (static site). Works fully offline after the first visit.
+  - type: web
+    name: scamshield-web
+    runtime: static
+    buildCommand: npm ci && npm run build:web
+    staticPublishPath: dist
+    routes:
+      # Single-page app: let the app's router handle every path.
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      # Always check for a new service worker so updates reach users.
+      - path: /sw.js
+        name: Cache-Control
+        value: no-cache
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: EXPO_PUBLIC_ANALYZER
+        value: rules
+
+  # Phase 2 API server. Returns 501 until the analyzer model is connected.
+  - type: web
+    name: scamshield-api
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      # Set in the Render dashboard. Never commit it.
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ANALYZER_MODEL
+        value: claude-haiku-5-5
+      # Change this if Render gives the web app a different URL.
+      - key: ALLOWED_ORIGIN
+        value: https://scamshield-web.onrender.com
