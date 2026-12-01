@@ -5,6 +5,7 @@ import { StyleSheet, View } from 'react-native';
 import { AppText } from '@/components/AppText';
 import { BigButton } from '@/components/BigButton';
 import { Icon } from '@/components/Icon';
+import { MessageBubble } from '@/components/MessageBubble';
 import { ReadAloudButton } from '@/components/ReadAloudButton';
 import { ScreenContainer } from '@/components/ScreenContainer';
 import { getLesson, lessonToSpeech, type Lesson } from '@/content/lessons';
@@ -26,29 +27,13 @@ function BulletList({ items, icon }: { items: string[]; icon: 'flag' | 'check' }
 }
 
 function LessonBody({ lesson, onStartQuiz }: { lesson: Lesson; onStartQuiz: () => void }) {
-  const { spacing, colors, radius } = useTheme();
   return (
     <ScreenContainer title={lesson.title}>
       <AppText variant="bodyLarge">{lesson.summary}</AppText>
       <ReadAloudButton text={lessonToSpeech(lesson)} label="Read this lesson to me" />
 
       <AppText variant="heading">What it looks like</AppText>
-      <View
-        accessible
-        accessibilityLabel={`Example ${lesson.example.from}: ${lesson.example.text}`}
-        style={{
-          backgroundColor: colors.surface,
-          borderColor: colors.border,
-          borderWidth: 2,
-          borderRadius: radius.md,
-          padding: spacing.md,
-          gap: spacing.xs,
-        }}>
-        <AppText bold color={colors.textMuted}>
-          {lesson.example.from}
-        </AppText>
-        <AppText>{lesson.example.text}</AppText>
-      </View>
+      <MessageBubble from={lesson.example.from} text={lesson.example.text} />
 
       <AppText variant="heading">Warning signs</AppText>
       <BulletList items={lesson.redFlags} icon="flag" />
