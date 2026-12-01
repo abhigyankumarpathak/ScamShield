@@ -1,0 +1,382 @@
+{
+  "lessons": [
+    {
+      "id": "family-emergency",
+      "title": "The “family emergency” scam",
+      "icon": "account-child",
+      "summary": "Someone pretends to be your grandchild or another relative in trouble and asks for money fast.",
+      "example": {
+        "from": "Phone call",
+        "text": "Grandma? It's me. I was in a car accident and the police are holding me. I need $3,000 for bail. Please don't tell Mom — she'll be so upset."
+      },
+      "redFlags": [
+        "A family member is in trouble and needs money right away.",
+        "They ask you to keep it a secret from the rest of the family.",
+        "They want gift cards, cash, a wire transfer, or a courier to pick up money.",
+        "Someone else gets on the phone saying they are a lawyer, police officer, or doctor."
+      ],
+      "whatToDo": [
+        "Stay calm. Say you will call back.",
+        "Hang up and call your family member on the number you already have.",
+        "Call another relative to check the story.",
+        "Never give cash to a courier or send gift cards."
+      ],
+      "quiz": [
+        {
+          "question": "Your “grandson” calls from jail and asks you not to tell his parents. What should you do?",
+          "options": ["Send the money quickly so he isn't stuck", "Hang up and call his parents or him on his usual number"],
+          "answer": 1,
+          "explanation": "Checking with family is the best way to find out the truth. Real family members won't be angry that you checked."
+        },
+        {
+          "question": "A “lawyer” says a courier will come to your house to pick up bail money. Is this normal?",
+          "options": ["Yes, lawyers often do this", "No, this is a scam sign"],
+          "answer": 1,
+          "explanation": "Real courts and lawyers do not send someone to your home to collect cash."
+        },
+        {
+          "question": "Why do scammers ask you to keep it secret?",
+          "options": ["So no one can warn you it's a scam", "Because it's the law"],
+          "answer": 0,
+          "explanation": "Scammers know that if you talk to someone, the trick will fall apart."
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "title": "Fake government calls (IRS, Social Security, Medicare)",
+      "icon": "bank",
+      "summary": "Someone pretends to be from a government office and says you owe money or that your benefits are in trouble.",
+      "example": {
+        "from": "Text message",
+        "text": "Social Security Administration: Your SSN has been suspended due to illegal activity. Call now or a warrant will be issued for your arrest."
+      },
+      "redFlags": [
+        "They threaten arrest, jail, or losing your benefits.",
+        "They say your Social Security number is “suspended.” That is not a real thing.",
+        "They want payment by gift card, wire transfer, Bitcoin, or cash.",
+        "They ask for your Social Security or Medicare number."
+      ],
+      "whatToDo": [
+        "Hang up or don't reply.",
+        "Remember: government offices usually send letters by mail first.",
+        "If you are worried, look up the office's real phone number yourself and call it.",
+        "Never pay a government bill with gift cards or Bitcoin."
+      ],
+      "quiz": [
+        {
+          "question": "A caller says your Social Security number is suspended. What is true?",
+          "options": ["You must pay to fix it today", "Social Security numbers do not get suspended. It's a scam."],
+          "answer": 1,
+          "explanation": "This is a made-up problem. Scammers use it to scare people."
+        },
+        {
+          "question": "The “IRS” wants you to pay with gift cards. What should you do?",
+          "options": ["Hang up", "Buy the cards so you don't get arrested"],
+          "answer": 0,
+          "explanation": "The government never takes gift cards as payment."
+        },
+        {
+          "question": "How can you check if a government call is real?",
+          "options": ["Call back the number they gave you", "Look up the office's real number yourself and call it"],
+          "answer": 1,
+          "explanation": "A number from the caller could lead right back to the scammer."
+        }
+      ]
+    },
+    {
+      "id": "tech-support",
+      "title": "Tech support pop-ups and calls",
+      "icon": "laptop",
+      "summary": "A scary message on your computer, or a phone call, says your computer has a virus and you must call for help.",
+      "example": {
+        "from": "Pop-up on your computer",
+        "text": "WARNING! Your computer is infected. Do not turn off your computer. Call Microsoft Support now at 1-888-555-0199."
+      },
+      "redFlags": [
+        "A loud or scary pop-up tells you to call a phone number.",
+        "Someone calls you out of the blue about a computer problem.",
+        "They ask to get into your computer from far away.",
+        "They want to be paid with gift cards, or say they “refunded too much” and need money back."
+      ],
+      "whatToDo": [
+        "Don't call the number on the screen.",
+        "Close the browser. If it won't close, turn the computer off and on again.",
+        "Never let a stranger control your computer.",
+        "Ask your trusted person or a local repair shop you know for help."
+      ],
+      "quiz": [
+        {
+          "question": "A pop-up says “Do not turn off your computer. Call this number.” What should you do?",
+          "options": ["Call the number right away", "Close the page or restart the computer"],
+          "answer": 1,
+          "explanation": "Real warnings from Microsoft or Apple never ask you to call a phone number."
+        },
+        {
+          "question": "A caller says they work for Microsoft and want to fix your computer. Is this real?",
+          "options": ["Probably not. Hang up.", "Yes, they check computers all the time"],
+          "answer": 0,
+          "explanation": "Tech companies don't call people to fix computers they didn't ask about."
+        },
+        {
+          "question": "They say they accidentally refunded you too much and need the extra back in gift cards. What is this?",
+          "options": ["A normal mistake", "A scam trick"],
+          "answer": 1,
+          "explanation": "The “refund” is fake. They just want you to send real money."
+        }
+      ]
+    },
+    {
+      "id": "bank-payment-app",
+      "title": "Fake bank alerts and payment-app scams",
+      "icon": "credit-card-lock",
+      "summary": "A message or call pretends to be your bank's fraud team and tricks you into sending money or sharing a code.",
+      "example": {
+        "from": "Text, then a phone call",
+        "text": "Bank Fraud Alert: Did you try to send $1,250 with Zelle? Reply NO and our fraud team will call you. (Then the caller asks you to “send the money to yourself” to protect it.)"
+      },
+      "redFlags": [
+        "They ask you to move money to “keep it protected.”",
+        "They ask for a code that was just texted to you.",
+        "They tell you to send money to yourself with Zelle, Venmo, or Cash App.",
+        "They tell you not to tell the bank teller why you are taking money out."
+      ],
+      "whatToDo": [
+        "Hang up, even if the caller ID shows your bank's name.",
+        "Call the number on the back of your card.",
+        "Never share a code that was texted to you.",
+        "Remember: your bank will never ask you to move money to keep it protected."
+      ],
+      "quiz": [
+        {
+          "question": "Your “bank” asks you to read them the code they just texted you. What should you do?",
+          "options": ["Read it so they can help", "Never share it. Hang up."],
+          "answer": 1,
+          "explanation": "That code is like a key to your account. Real banks never ask for it."
+        },
+        {
+          "question": "The caller ID says it's your bank. Does that mean it's really your bank?",
+          "options": ["Yes", "No. Caller ID can be faked."],
+          "answer": 1,
+          "explanation": "Scammers can make any name or number show up on caller ID."
+        },
+        {
+          "question": "What is the best way to reach your real bank?",
+          "options": ["The number on the back of your card", "The number in the text message"],
+          "answer": 0,
+          "explanation": "The number on your card is real. A number in a surprise text may not be."
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "Fake package delivery texts",
+      "icon": "package-variant",
+      "summary": "A text says there's a problem with a package and asks you to tap a link and pay a small fee.",
+      "example": {
+        "from": "Text message",
+        "text": "USPS: Your package could not be delivered due to an incomplete address. Update now: usps-redelivery.top"
+      },
+      "redFlags": [
+        "You weren't expecting a package.",
+        "They ask for a small fee to deliver it.",
+        "The link looks odd or doesn't match the real company's website.",
+        "They ask for your card number or address details."
+      ],
+      "whatToDo": [
+        "Don't tap the link.",
+        "If you ordered something, check the tracking number from the store's own website or app.",
+        "Delete the text.",
+        "Never pay a fee through a link in a text."
+      ],
+      "quiz": [
+        {
+          "question": "A text says your package needs a $1.99 fee to be delivered. What should you do?",
+          "options": ["Pay it, it's only $1.99", "Don't tap the link. Delete the text."],
+          "answer": 1,
+          "explanation": "The small fee is a trick to get your card number."
+        },
+        {
+          "question": "Which link is more likely to be fake?",
+          "options": ["usps.com", "usps-redelivery.top"],
+          "answer": 1,
+          "explanation": "Scammers add extra words to real names to make fake websites look real."
+        },
+        {
+          "question": "You did order something. How can you check on it?",
+          "options": ["Use the store's own website or app", "Tap the link in the text"],
+          "answer": 0,
+          "explanation": "Going to the real website yourself is always the better choice."
+        }
+      ]
+    },
+    {
+      "id": "prize",
+      "title": "Prize and lottery scams",
+      "icon": "gift",
+      "summary": "Someone says you won money or a prize, but you have to pay a fee first.",
+      "example": {
+        "from": "Letter, call, or text",
+        "text": "Congratulations! You won $850,000 in the International Lottery. To release your winnings, pay a $499 processing fee."
+      },
+      "redFlags": [
+        "You “won” a contest you never entered.",
+        "You must pay a fee, taxes, or shipping to get your prize.",
+        "They want payment by gift card, wire transfer, or crypto.",
+        "They say the offer ends very soon."
+      ],
+      "whatToDo": [
+        "Don't pay anything.",
+        "Don't give your bank or card details.",
+        "Remember: real prizes don't make you pay to collect.",
+        "Stop answering their calls or messages."
+      ],
+      "quiz": [
+        {
+          "question": "You won a prize, but you must pay $200 in fees first. Is this real?",
+          "options": ["Probably a scam", "Probably real"],
+          "answer": 0,
+          "explanation": "Real prizes don't charge you to collect them."
+        },
+        {
+          "question": "Can you win a lottery you never entered?",
+          "options": ["Yes, sometimes", "No"],
+          "answer": 1,
+          "explanation": "If you didn't enter, you didn't win."
+        },
+        {
+          "question": "What's the best thing to do with a “you won” message?",
+          "options": ["Reply to ask for more details", "Ignore it and delete it"],
+          "answer": 1,
+          "explanation": "Replying tells scammers your number works, and they may try again."
+        }
+      ]
+    },
+    {
+      "id": "romance",
+      "title": "Romance scams",
+      "icon": "heart",
+      "summary": "Someone you meet online builds a close friendship or romance, then asks for money.",
+      "example": {
+        "from": "Online message",
+        "text": "My darling, I can't wait to finally meet you. I'm stuck overseas and my bank card is blocked. Could you send money for my plane ticket? I'll pay you back."
+      },
+      "redFlags": [
+        "They say they love you very quickly.",
+        "They always have a reason not to meet or video chat.",
+        "They are far away — overseas, in the military, or working on an oil rig.",
+        "They ask for money for travel, medical bills, customs fees, or an investment."
+      ],
+      "whatToDo": [
+        "Never send money to someone you haven't met in person.",
+        "Talk to a friend or family member about the relationship.",
+        "Be careful if they ask you to keep it secret.",
+        "Stop contact if they ask for money."
+      ],
+      "quiz": [
+        {
+          "question": "Your online friend has never video chatted but needs money for a plane ticket to visit you. What should you do?",
+          "options": ["Send the money", "Don't send money. Talk to someone you trust."],
+          "answer": 1,
+          "explanation": "Asking for travel money is one of the most common romance tricks."
+        },
+        {
+          "question": "Is it a warning sign if someone says “I love you” after only a few days of messages?",
+          "options": ["Yes", "No"],
+          "answer": 0,
+          "explanation": "Scammers move fast to build trust before asking for money."
+        },
+        {
+          "question": "Who is a good person to tell about a new online relationship?",
+          "options": ["Nobody, it's private", "A friend or family member you trust"],
+          "answer": 1,
+          "explanation": "Someone outside the relationship can often spot the warning signs."
+        }
+      ]
+    },
+    {
+      "id": "investment",
+      "title": "Investment and crypto scams",
+      "icon": "chart-line",
+      "summary": "Someone promises big, guaranteed profits from an investment, often with Bitcoin or crypto.",
+      "example": {
+        "from": "Text or social media",
+        "text": "Exclusive opportunity: double your money in 30 days with our crypto trading platform. Guaranteed returns, no risk!"
+      },
+      "redFlags": [
+        "They promise profits that are “guaranteed” or “no risk.”",
+        "They push you to act fast before the chance is gone.",
+        "They want payment in crypto or by wire transfer.",
+        "An app shows big “profits,” but you can't take your money out without paying a fee."
+      ],
+      "whatToDo": [
+        "Don't invest because of a text, call, or social media message.",
+        "Talk to a financial advisor you already know and trust.",
+        "Never pay a fee to take out your own money.",
+        "Be extra careful if a new online friend gives you investment tips."
+      ],
+      "quiz": [
+        {
+          "question": "Someone promises your money will double in a month with no risk. What is this?",
+          "options": ["A great deal", "A warning sign"],
+          "answer": 1,
+          "explanation": "Real investments always have some risk. Nobody can promise profits."
+        },
+        {
+          "question": "The trading app says you made a lot of money, but you must pay a fee to take it out. What should you do?",
+          "options": ["Pay the fee", "Stop and ask someone you trust"],
+          "answer": 1,
+          "explanation": "This is how many crypto scams take even more money."
+        },
+        {
+          "question": "Who should you talk to before investing?",
+          "options": ["A stranger who texted you", "An advisor or family member you trust"],
+          "answer": 1,
+          "explanation": "People you already know can help you think it through."
+        }
+      ]
+    },
+    {
+      "id": "voice-clone",
+      "title": "AI voice-copy calls",
+      "icon": "account-voice",
+      "summary": "Scammers can use computers to copy the voice of someone you love and then call you pretending to be them.",
+      "example": {
+        "from": "Phone call",
+        "text": "(In your daughter's voice) “Mom, I'm in big trouble. I need money right now. Please, I can't talk long.”"
+      },
+      "redFlags": [
+        "The voice sounds right, but the call is a surprise and very upsetting.",
+        "They need money right now and can't talk long.",
+        "They don't answer simple personal questions.",
+        "They ask for gift cards, wire transfers, crypto, or cash."
+      ],
+      "whatToDo": [
+        "Hang up and call the person back on the number you already have.",
+        "Set up a family code word that only your family knows.",
+        "Ask a question only the real person would know.",
+        "Call your trusted person if you're unsure."
+      ],
+      "quiz": [
+        {
+          "question": "The voice on the phone sounds exactly like your grandson. Does that prove it's him?",
+          "options": ["Yes", "No. Voices can be copied."],
+          "answer": 1,
+          "explanation": "Computers can copy a voice from short videos found online."
+        },
+        {
+          "question": "What is a family code word for?",
+          "options": ["To prove a caller really is family", "To unlock your phone"],
+          "answer": 0,
+          "explanation": "A secret word that only your family knows is hard for scammers to guess."
+        },
+        {
+          "question": "What's the best way to check a scary call from family?",
+          "options": ["Hang up and call them back on their usual number", "Stay on the line and do what they ask"],
+          "answer": 0,
+          "explanation": "Calling back on a number you know reaches the real person."
+        }
+      ]
+    }
+  ]
+}
