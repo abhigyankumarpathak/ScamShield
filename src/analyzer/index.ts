@@ -1,3 +1,4 @@
+import { analyzeRemote } from './remoteEngine';
 import { analyzeWithRules } from './ruleEngine';
 import type { RiskReport } from './types';
 
@@ -11,7 +12,9 @@ export function getAnalyzerMode(): AnalyzerMode {
 }
 
 export async function analyzeMessage(text: string): Promise<RiskReport> {
-  // The server engine is added in Phase 2. Until then "ai" mode also uses
-  // the local rules, so the user always gets an answer.
+  if (getAnalyzerMode() === 'ai') {
+    // Falls back to the local rules on any server problem.
+    return analyzeRemote(text);
+  }
   return analyzeWithRules(text);
 }
